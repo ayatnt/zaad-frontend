@@ -1,0 +1,26 @@
+{
+  "name": "zaad-grocery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "منصة زاد لتسوق البقالة والمنتجات الغذائية مع الدفع الإلكتروني",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "chart.js": "^4.6.3",
+    "pinia": "^2.3.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "vite": "^6.0.3"
+  }
+}
